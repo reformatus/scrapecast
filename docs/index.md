@@ -9,9 +9,9 @@ _A Kecskeméti Református Gyülekezetben elhangzott istentiszteletek, egyéb al
 Automatikusan frissül a krek.hu/igehirdetesek oldal alapján.\
 Köszönjük az utómunkát: Alföldy-Boruss Illés, Csősz Győző, Molnár Tamás, Papp Attila_
 
-✅ Legutóbb frissítve: Sun, 29 Nov 2026 16:35:06 +0100
+✅ Legutóbb frissítve: Sun, 29 Nov 2026 23:41:13 +0100
 
-Epizódok száma: 3715
+Epizódok száma: 3716
 
 **Elérhető:**
  - [Spotify](https://open.spotify.com/show/6xtPzwRylDoUcGQtX92ZBT)
@@ -24,12 +24,12 @@ Epizódok száma: 3715
  - [RSS (kézi hozzáadáshoz)](https://reflabs.hu/scrapecast/krek.rss)
 
 **Legutóbbi epizódok:**
+ - 2026.11.29 - Megállás a rohanásban - 17h - KERT - Nagy Henrietta
  - 2026.11.29 - Isten vár ránk - Istentisztelet a Kaszap utcai Református Óvoda szolgálatával - 11h - Borsos-Pintér Nóra
  - 2026.11.29 - „…mert a népek eljönnek mind, és leborulnak előtted…" - 9h - Varga Nándor
  - 2026.11.29 - A Bárány győzelme és az ítélet reménysége - Széchenyiváros - Pál Ferenc
  - 2026.11.28 - Neki növekednie kell - ˝Boldog az, aki nem bontrákozik meg bennem" - Bűnbánati hét - 17h - Kuti József
  - 2026.11.27 - Neki növekedni kell - "ő majd Szentlélekkel és tűzzel keresztel titeket." - Bűnbánati hét - 17h - Kurta Szabolcs
- - 2026.11.26 - Neki növekedni kell - Mit tegyünk hát? - Bűnbánati hét - 17h - Édes Árpád
 
 ---
 

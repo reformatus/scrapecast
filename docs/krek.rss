@@ -6,7 +6,7 @@
       <![CDATA[A Kecskeméti Református Gyülekezetben elhangzott istentiszteletek, egyéb alkalmak felvételei.
 Automatikusan frissül a krek.hu/igehirdetesek oldal alapján.
 Köszönjük az utómunkát: Alföldy-Boruss Illés, Csősz Győző, Molnár Tamás, Papp Attila 
-Legutóbb frissítve: Sun, 29 Nov 2026 16:35:06 +0100]]>
+Legutóbb frissítve: Sun, 29 Nov 2026 23:41:13 +0100]]>
     </description>
     <link>https://krek.hu</link>
     <image>
@@ -17,7 +17,7 @@ Legutóbb frissítve: Sun, 29 Nov 2026 16:35:06 +0100]]>
       <link>https://krek.hu</link>
     </image>
     <generator>ScrapeCast</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 16:35:06 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:41:13 +0100</lastBuildDate>
     <author>
       <![CDATA[Kecskeméti Református Egyházközség]]>
     </author>
@@ -32,7 +32,7 @@ Legutóbb frissítve: Sun, 29 Nov 2026 16:35:06 +0100]]>
       <![CDATA[A Kecskeméti Református Gyülekezetben elhangzott istentiszteletek, egyéb alkalmak felvételei.
 Automatikusan frissül a krek.hu/igehirdetesek oldal alapján.
 Köszönjük az utómunkát: Alföldy-Boruss Illés, Csősz Győző, Molnár Tamás, Papp Attila 
-Legutóbb frissítve: Sun, 29 Nov 2026 16:35:06 +0100]]>
+Legutóbb frissítve: Sun, 29 Nov 2026 23:41:13 +0100]]>
     </itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:owner>
@@ -45,6 +45,40 @@ Legutóbb frissítve: Sun, 29 Nov 2026 16:35:06 +0100]]>
     </itunes:category>
     <itunes:image href="https://reflabs.hu/scrapecast/assets/krek/logo.png"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+    <item>
+      <title>Megállás a rohanásban - 17h - KERT | Nagy Henrietta | 2026.11.29</title>
+      <description>
+        <![CDATA[<br/>
+<p>Igerész: 2 Mózes 14,9-14</p>
+<p>Lelkész: Nagy Henrietta</p>
+<br/>
+<hr/>
+<p>Lejátszás közvetlen fájlból (hiba esetén): <a href="https://store.krek.hu/media/files/igehirdetesek/20261129_17h_NH_2Mózes_14,9-14_Megállás_a_rohanásban.mp3">https://store.krek.hu/media/files/igehirdetesek/20261129_17h_NH_2Mózes_14,9-14_Megállás_a_rohanásban.mp3</a></p>
+<br/>
+<p>Becsült hossz: 4332 mp</p>
+<p>Generálta: <a href="https://reformatus.github.io/scrapecast">ScrapeCast</a> by Fodor Benedek</p>
+<p>UUID: 47f91b37-2729-4d02-9d8e-a7ea4e9c0bc7</p>]]>
+      </description>
+      <guid isPermaLink="false">47f91b37-2729-4d02-9d8e-a7ea4e9c0bc7</guid>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0100</pubDate>
+      <enclosure url="https://store.krek.hu/media/files/igehirdetesek/20261129_17h_NH_2Mózes_14,9-14_Megállás_a_rohanásban.mp3" length="69321202" type="audio/mpeg"/>
+      <itunes:summary>
+        <![CDATA[<br/>
+<p>Igerész: 2 Mózes 14,9-14</p>
+<p>Lelkész: Nagy Henrietta</p>
+<br/>
+<hr/>
+<p>Lejátszás közvetlen fájlból (hiba esetén): <a href="https://store.krek.hu/media/files/igehirdetesek/20261129_17h_NH_2Mózes_14,9-14_Megállás_a_rohanásban.mp3">https://store.krek.hu/media/files/igehirdetesek/20261129_17h_NH_2Mózes_14,9-14_Megállás_a_rohanásban.mp3</a></p>
+<br/>
+<p>Becsült hossz: 4332 mp</p>
+<p>Generálta: <a href="https://reformatus.github.io/scrapecast">ScrapeCast</a> by Fodor Benedek</p>
+<p>UUID: 47f91b37-2729-4d02-9d8e-a7ea4e9c0bc7</p>]]>
+      </itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>4332</itunes:duration>
+      <itunes:image href="https://reflabs.hu/scrapecast/assets/krek/episode-art/18.png"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Isten vár ránk - Istentisztelet a Kaszap utcai Református Óvoda szolgálatával - 11h | Borsos-Pintér Nóra | 2026.11.29</title>
       <description>
