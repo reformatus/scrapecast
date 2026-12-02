@@ -63,9 +63,9 @@ Epizódok száma: 8
 _Marco de Leeuw van Weenen, a Tolnai Református Egyházmegye missziói munkatársának igehirdetései.\
 Automatikusan frissül a https://marko.reformatus.hu/ oldal alapján._
 
-✅ Legutóbb frissítve: Sun, 15 Nov 2026 20:47:16 +0100
+✅ Legutóbb frissítve: Wed, 02 Dec 2026 05:30:27 +0100
 
-Epizódok száma: 1110
+Epizódok száma: 1117
 
 **Elérhető:**
  - [Spotify](https://open.spotify.com/show/7ETtVJt3N9QxHxVNo60C9J)
@@ -76,12 +76,12 @@ Epizódok száma: 1110
  - [RSS (kézi hozzáadáshoz)](https://reflabs.hu/scrapecast/marco.rss)
 
 **Legutóbbi epizódok:**
- - 2026.11.15 - Jel 22,6-17 - Bibliamagyarázat - A jelenések könyve
- - 2026.11.13 - Jn 13,33-14,6 - Bibliamagyarázat - János evangéliuma
- - 2026.11.08 - 1Thessz 4,13-18 - Bibliamagyarázat - Pál első levele a thesszalonikaiakhoz
- - 2026.11.02 - Közösségmûködtetési modellek (2) - Lelkészképzés
- - 2026.11.01 - Mi lesz a feltámadás után? - Vallásismeret - Keresztyén élet
- - 2026.10.31 - Ítélet - Vallásismeret - Keresztyén élet
+ - 2026.11.29 - 1Sám 16,7 - Bibliamagyarázat - Sámuel első könyve
+ - 2026.11.28 - 1Sám 12 - Bibliamagyarázat - Sámuel első könyve
+ - 2026.11.27 - 1Sám 7,13-8,22 - Bibliamagyarázat - Sámuel első könyve
+ - 2026.11.26 - 1Sám 1,24-2,11 - Bibliamagyarázat - Sámuel első könyve
+ - 2026.11.25 - 1Sám 1,1-23 - Bibliamagyarázat - Sámuel első könyve
+ - 2026.11.22 - Préd 3,11 - Bibliamagyarázat - A prédikátor könyve
 
 ---
 
