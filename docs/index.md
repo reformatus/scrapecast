@@ -9,9 +9,9 @@ _A Kecskeméti Református Gyülekezetben elhangzott istentiszteletek, egyéb al
 Automatikusan frissül a krek.hu/igehirdetesek oldal alapján.\
 Köszönjük az utómunkát: Alföldy-Boruss Illés, Csősz Győző, Molnár Tamás, Papp Attila_
 
-✅ Legutóbb frissítve: Sun, 06 Dec 2026 16:41:14 +0100
+✅ Legutóbb frissítve: Sun, 06 Dec 2026 23:47:27 +0100
 
-Epizódok száma: 3719
+Epizódok száma: 3720
 
 **Elérhető:**
  - [Spotify](https://open.spotify.com/show/6xtPzwRylDoUcGQtX92ZBT)
@@ -24,12 +24,12 @@ Epizódok száma: 3719
  - [RSS (kézi hozzáadáshoz)](https://reflabs.hu/scrapecast/krek.rss)
 
 **Legutóbbi epizódok:**
+ - 2026.12.06 - Béke a zűrzavarban - 17h - KERT - Nagy Henrietta
  - 2026.12.06 - „Hamarosan célhoz ér, és nem csal meg," - 11h - Kohi-Pál Eszter
  - 2026.12.06 - „Mindenkor örüljetek, szüntelen imádkozzatok, mindenért hálát adjatok" - 9h - Koncz-Vágási Katalin
  - 2026.12.06 - Éber szívvel, ünneplőben - Széchenyiváros - Csapó Bálint
  - 2026.11.29 - Megállás a rohanásban - 17h - KERT - Nagy Henrietta
  - 2026.11.29 - Isten vár ránk - Istentisztelet a Kaszap utcai Református Óvoda szolgálatával - 11h - Borsos-Pintér Nóra
- - 2026.11.29 - „…mert a népek eljönnek mind, és leborulnak előtted…" - 9h - Varga Nándor
 
 ---
 
