@@ -9,9 +9,9 @@ _A Kecskeméti Református Gyülekezetben elhangzott istentiszteletek, egyéb al
 Automatikusan frissül a krek.hu/igehirdetesek oldal alapján.\
 Köszönjük az utómunkát: Alföldy-Boruss Illés, Csősz Győző, Molnár Tamás, Papp Attila_
 
-✅ Legutóbb frissítve: Sun, 29 Nov 2026 23:41:13 +0100
+✅ Legutóbb frissítve: Sun, 06 Dec 2026 16:41:14 +0100
 
-Epizódok száma: 3716
+Epizódok száma: 3719
 
 **Elérhető:**
  - [Spotify](https://open.spotify.com/show/6xtPzwRylDoUcGQtX92ZBT)
@@ -24,12 +24,12 @@ Epizódok száma: 3716
  - [RSS (kézi hozzáadáshoz)](https://reflabs.hu/scrapecast/krek.rss)
 
 **Legutóbbi epizódok:**
+ - 2026.12.06 - „Hamarosan célhoz ér, és nem csal meg," - 11h - Kohi-Pál Eszter
+ - 2026.12.06 - „Mindenkor örüljetek, szüntelen imádkozzatok, mindenért hálát adjatok" - 9h - Koncz-Vágási Katalin
+ - 2026.12.06 - Éber szívvel, ünneplőben - Széchenyiváros - Csapó Bálint
  - 2026.11.29 - Megállás a rohanásban - 17h - KERT - Nagy Henrietta
  - 2026.11.29 - Isten vár ránk - Istentisztelet a Kaszap utcai Református Óvoda szolgálatával - 11h - Borsos-Pintér Nóra
  - 2026.11.29 - „…mert a népek eljönnek mind, és leborulnak előtted…" - 9h - Varga Nándor
- - 2026.11.29 - A Bárány győzelme és az ítélet reménysége - Széchenyiváros - Pál Ferenc
- - 2026.11.28 - Neki növekednie kell - ˝Boldog az, aki nem bontrákozik meg bennem" - Bűnbánati hét - 17h - Kuti József
- - 2026.11.27 - Neki növekedni kell - "ő majd Szentlélekkel és tűzzel keresztel titeket." - Bűnbánati hét - 17h - Kurta Szabolcs
 
 ---
 
@@ -63,9 +63,9 @@ Epizódok száma: 8
 _Marco de Leeuw van Weenen, a Tolnai Református Egyházmegye missziói munkatársának igehirdetései.\
 Automatikusan frissül a https://marko.reformatus.hu/ oldal alapján._
 
-✅ Legutóbb frissítve: Wed, 02 Dec 2026 05:30:27 +0100
+✅ Legutóbb frissítve: Sun, 06 Dec 2026 16:41:29 +0100
 
-Epizódok száma: 1117
+Epizódok száma: 1118
 
 **Elérhető:**
  - [Spotify](https://open.spotify.com/show/7ETtVJt3N9QxHxVNo60C9J)
@@ -76,12 +76,12 @@ Epizódok száma: 1117
  - [RSS (kézi hozzáadáshoz)](https://reflabs.hu/scrapecast/marco.rss)
 
 **Legutóbbi epizódok:**
+ - 2026.12.06 - Gal 3,19-29 - Bibliamagyarázat - Pál levele a galatákhoz
  - 2026.11.29 - 1Sám 16,7 - Bibliamagyarázat - Sámuel első könyve
  - 2026.11.28 - 1Sám 12 - Bibliamagyarázat - Sámuel első könyve
  - 2026.11.27 - 1Sám 7,13-8,22 - Bibliamagyarázat - Sámuel első könyve
  - 2026.11.26 - 1Sám 1,24-2,11 - Bibliamagyarázat - Sámuel első könyve
  - 2026.11.25 - 1Sám 1,1-23 - Bibliamagyarázat - Sámuel első könyve
- - 2026.11.22 - Préd 3,11 - Bibliamagyarázat - A prédikátor könyve
 
 ---
 
