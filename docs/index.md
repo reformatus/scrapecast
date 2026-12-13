@@ -9,9 +9,9 @@ _A Kecskeméti Református Gyülekezetben elhangzott istentiszteletek, egyéb al
 Automatikusan frissül a krek.hu/igehirdetesek oldal alapján.\
 Köszönjük az utómunkát: Alföldy-Boruss Illés, Csősz Győző, Molnár Tamás, Papp Attila_
 
-✅ Legutóbb frissítve: Sun, 06 Dec 2026 23:47:27 +0100
+✅ Legutóbb frissítve: Sun, 13 Dec 2026 22:40:36 +0100
 
-Epizódok száma: 3720
+Epizódok száma: 3724
 
 **Elérhető:**
  - [Spotify](https://open.spotify.com/show/6xtPzwRylDoUcGQtX92ZBT)
@@ -24,12 +24,12 @@ Epizódok száma: 3720
  - [RSS (kézi hozzáadáshoz)](https://reflabs.hu/scrapecast/krek.rss)
 
 **Legutóbbi epizódok:**
+ - 2026.12.13 - Csend a zajban - 17h - KERT - Csapó Bálint
+ - 2026.12.13 - „És hatalom, és dicsőség és uralom adatott neki,…” - 11h - Komádi Róbert
+ - 2026.12.13 - „És láttam a megnyílt eget: íme egy fehér ló és aki rajta ül, annak a neve Hű és Igaz,…” - 9h - Varga Nándor
+ - 2026.12.13 - „Boldogok, akik hivatalosak…” - Széchenyiváros - Pál Ferenc
  - 2026.12.06 - Béke a zűrzavarban - 17h - KERT - Nagy Henrietta
  - 2026.12.06 - „Hamarosan célhoz ér, és nem csal meg," - 11h - Kohi-Pál Eszter
- - 2026.12.06 - „Mindenkor örüljetek, szüntelen imádkozzatok, mindenért hálát adjatok" - 9h - Koncz-Vágási Katalin
- - 2026.12.06 - Éber szívvel, ünneplőben - Széchenyiváros - Csapó Bálint
- - 2026.11.29 - Megállás a rohanásban - 17h - KERT - Nagy Henrietta
- - 2026.11.29 - Isten vár ránk - Istentisztelet a Kaszap utcai Református Óvoda szolgálatával - 11h - Borsos-Pintér Nóra
 
 ---
 
@@ -63,9 +63,9 @@ Epizódok száma: 8
 _Marco de Leeuw van Weenen, a Tolnai Református Egyházmegye missziói munkatársának igehirdetései.\
 Automatikusan frissül a https://marko.reformatus.hu/ oldal alapján._
 
-✅ Legutóbb frissítve: Wed, 09 Dec 2026 23:28:10 +0100
+✅ Legutóbb frissítve: Sun, 13 Dec 2026 22:40:49 +0100
 
-Epizódok száma: 1119
+Epizódok száma: 1120
 
 **Elérhető:**
  - [Spotify](https://open.spotify.com/show/7ETtVJt3N9QxHxVNo60C9J)
@@ -76,12 +76,12 @@ Epizódok száma: 1119
  - [RSS (kézi hozzáadáshoz)](https://reflabs.hu/scrapecast/marco.rss)
 
 **Legutóbbi epizódok:**
+ - 2026.12.13 - Mt 11,2-11 - Bibliamagyarázat - Máté evangéliuma
  - 2026.12.07 - Közösségmûködtetési modellek (3) - Lelkészképzés
  - 2026.12.06 - Gal 3,19-29 - Bibliamagyarázat - Pál levele a galatákhoz
  - 2026.11.29 - 1Sám 16,7 - Bibliamagyarázat - Sámuel első könyve
  - 2026.11.28 - 1Sám 12 - Bibliamagyarázat - Sámuel első könyve
  - 2026.11.27 - 1Sám 7,13-8,22 - Bibliamagyarázat - Sámuel első könyve
- - 2026.11.26 - 1Sám 1,24-2,11 - Bibliamagyarázat - Sámuel első könyve
 
 ---
 
